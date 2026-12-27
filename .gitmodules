@@ -1,0 +1,3 @@
+[submodule "hardware/altium/altium_libs"]
+	path = hardware/altium/altium_libs
+	url = git@github.com:MikhaelKaa/altium_libs.git

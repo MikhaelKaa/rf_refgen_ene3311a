@@ -1,0 +1,30 @@
+# Altium Designer - служебные каталоги и бэкапы
+History/
+__Previews/
+Project Logs*/
+*.SchDocDot
+*.PcbDocDot
+*.SchLibDot
+*.PcbLibDot
+hardware/altium/Build/
+
+# KiCad - временные файлы, блокировки, бэкапы
+~*.lck
+*-backups/
+*.sch-bak
+*.kicad_pcb-bak
+*.kicad_pro.lck
+
+# Qucs-S - результаты симуляции (пересчитываются из схемы и моделей)
+hardware/sim/*.dat
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
